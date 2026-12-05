@@ -43,6 +43,7 @@ Verify each and **report the result** before saying it is complete. Work reporte
 - [ ] **Do not hand-edit `index.md`.** Run `python .claude/scripts/gen_index.py --apply` once at the end of the batch. Editing it by hand means reading the whole catalogue on every ingest, and it drifts anyway. New pages appear as bare lines; add a description later if the page deserves one.
 - [ ] **Any standing extraction hook has run.** If the principal maintains a recurring collection: quotable praise, testimonials, pricing data, competitor mentions: it is harvested now, with a timestamp, not rediscovered later by re-reading everything. These are listed in `wiki/identity.md`.
 - [ ] **No page created has zero inbound links.**
+- [ ] **Every wikilink in every filed file resolves, raw frontmatter included.** Run `python .claude/scripts/check_links.py --since 1` and get 0 unresolved before reporting done. Web-clipper transcripts carry `author: "[[Channel]]"`. **For each new channel, create a stub page in `wiki/concepts/<Channel>.md`** (`type: concept`, tags `[youtube-channel, stub]`) listing its source pages and hub. If the clipper split a title into fake authors, set `author: []` when moving the file into `raw/` (cleaning at move time is allowed, before the file counts as filed). *(Why: channel links in clipper frontmatter pass every other check and show as ghost nodes in the graph.)*
 
 ## Filenames: the collision trap
 
