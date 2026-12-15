@@ -34,7 +34,7 @@ Before drafting, look for the sender's past messages **to this recipient** (Gmai
 
 - **No invented facts, policies, offers or positions.** Every claim about the sender, the recipient or their organization traces to a vault file, an export the owner supplied, or a cited web source. Missing: leave it out or ask the owner.
 - **Check the recipient's role** before choosing who to write to. A role or title comes from a source (staff page, signature, LinkedIn), cited in the draft notes. Never guess an email address: if the address is not in a source, say so.
-- **Unverified details in the message** (dates, amounts, "this spring") are named in the reply as things to confirm.
+- **Leave out what no source confirms.** A name, relation, date, amount or other detail that no source confirms stays out of the draft, or becomes a neutral word ("your partner", not a name guessed from a transcript). Do not put it in and flag it. Name what you left out in the reply, so the principal can add it if they know it.
 
 ## 4. Deliver
 
