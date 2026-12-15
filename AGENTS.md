@@ -78,6 +78,7 @@ Each loads a skill on demand. **The detail is deliberately not in this file.**
 | A question about the principal, a client, a topic, or provenance | `.claude/skills/aegis-query/SKILL.md` |
 | "What's broken", a health check, a cleanup, a lint pass | `.claude/skills/aegis-lint/SKILL.md` |
 | Creating, editing, renaming or filing any wiki page | `.claude/skills/aegis-vault-writing/SKILL.md` |
+| Drafting, revising or reviewing a narrated story script (video, podcast, audio story) | `.claude/skills/aegis-story-script/SKILL.md` |
 
 **In a runtime with a native skills mechanism these install as skills and load automatically when a prompt matches: do not read them by hand.** In any other runtime, read the file at the path above when its row applies.
 
