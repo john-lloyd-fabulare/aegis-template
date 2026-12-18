@@ -10,6 +10,8 @@ description: >
 
 # AEGIS story script
 
+Design the story first with `aegis-storytelling`; this skill drafts and reviews. Working form: [[Story Script Template]] stages 6 to 8.
+
 Treat the story as a project folder, not a chat. The bible, outline, scene spec and each draft are separate Markdown files in one story folder (`<story-folder>`). Read only what each task needs, every time.
 
 Method sources: the ClaudeWorld creative writing guide (production bible, scene spec, "react, don't accept", a "no" list), and two MIT repos used for technique only: danjdewhurst/story-skills (promise and payoff checks, report before edit) and geobond13/fiction-forge (cold read with a reader ledger and severities). **Read any third-party skill in full before installing it.** fiction-forge, for example, starts a Python server when its folder opens in Claude Code.
@@ -54,6 +56,14 @@ Keep these in the draft's notes, updated each pass:
 - **Follow the owner's "no" list.** Keep it at the top of the bible and apply every line. Typical entries: banned punctuation, coined capitalised names, the chosen one, copying a named work's mechanics or look.
 - **Real-world facts** trace to a cited source or a live check. Invented world rules need no source but must match the bible.
 - **Word budget:** set by narration speed (for example, 150 words a minute). Report the count per act.
+
+## 5b. Line-level rules
+
+- Each scene zooms in: where (named, not over-described), what they are doing, the raw thought, the emotion shown on the body, the exact short words.
+- Plain words: short sentences, a low reading level, no hedges (if, maybe, might).
+- Never narrate what the picture or sound already shows (two plus two).
+- Loop openers between sections use a contrast word (but, actually, instead, turns out).
+- Before production, run an audio blueprint: a rough narration with music under it, listened to for pacing, with the content words marked for stress.
 
 ## 6. Review before "done"
 

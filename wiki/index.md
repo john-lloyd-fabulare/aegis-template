@@ -29,5 +29,6 @@ Catalogue of every page in this vault.
 
 ## Concepts
 
+- [[Story Script Template]]
 - [[Vault Failure Modes (Recurring Defects)]]
 - [[Voice Guide — Template]]
